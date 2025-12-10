@@ -1,4 +1,4 @@
-# HR Workflow Automation Dashboard – Fullstack (Advanced)
+# HR Workflow Automation Dashboard – Fullstack
 
 - Frontend: React + Vite + TypeScript + React Flow
 - Backend: Node + Express (mock APIs)
